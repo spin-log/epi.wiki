@@ -1,4 +1,4 @@
-Welcome to the epi wiki!
+`spin ⠶ log ⠶ epi`
 
 ## ⑱
 
