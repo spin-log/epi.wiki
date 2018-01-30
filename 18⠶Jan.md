@@ -144,11 +144,11 @@
 ## 29
 
 - ⠶ 0: [[Against overjoy in medias res]]
-- ⠶ 1: [[]]
+- ⠶ 1: 
 
 ## 30
 
-- ⠶ 0: [[]]
+- ⠶ 0: [['Discretisation' over 'complexity']]
 - ⠶ 1: [[]]
 
 ## 31
