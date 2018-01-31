@@ -149,7 +149,7 @@
 ## 30
 
 - ⠶ 0: [['Discretisation' over 'complexity']]
-- ⠶ 1: [[]]
+- ⠶ 1: [[On abstracted learning and low friction knowledge representations]]
 
 ## 31
 
