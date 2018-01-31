@@ -1,1 +1,1 @@
--
+Monthly progress review on goal/task completion, habit making/breaking, etc. Diary helps illustrate this (particularly time usage) log slightly more deeply, reeds can highlight points to pick back up at

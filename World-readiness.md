@@ -1,1 +1,2 @@
--
+[via: CS231n⠶L1, @28:50] Fei-fei Li: “Are we ready to recognise most of the objects in the world?” (RE: motivation for ImageNet)
+↪ qu⠶labs is based on this idea that you actually need to prepare context first when dealing with large datasets—but rather than object recognition it's more about placing works in institutional surroundings as 'first class' priority. This would be a useful concept to explain my ideas behind queck/spin-systems.
