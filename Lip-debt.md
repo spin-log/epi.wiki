@@ -1,1 +1,1 @@
--
+By analogy to lip service, the 'negative life' of unpursued leads invisible beneath an outward appearance/dissimulation (hence people often take pride in claiming to read everything they tweet, whereas others use Twitter as a 'to read' outlet or something in between).

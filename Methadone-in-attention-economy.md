@@ -1,1 +1,11 @@
--
+Scrolling through thousands of articles in Feedly (RSS reader for scientific journals), struck by the inadequacy of the _Time Well Spent_ movement \[Mustafa Suleyman praises in [his WIRED editorial][Suleyman18] (yesterday)\]'s presentation of 'addiction' as some implicit ill, as if it were not entirely context-specific (and, as 'filter bubble' is often now used, wielded so as to absolve users of agency). Caffeine, cigarettes, and methadone are all addictive substances, yet judgement of the appropriateness of their use is often based on a context—most strongly for that of methadone, an addiction to which is no doubt harmful, but on some unrealistic axis wherein abstinence and relapse potential therein are glorified in an inhumane way.
+
+[Suleyman18]: https://www.wired.co.uk/article/mustafa-suleyman-deepmind-ai-morals-ethics "Mustafa Suleyman (5 January 2018) DeepMind's Mustafa Suleyman: In 2018, AI will gain a moral compass. WIRED"
+
+It is surely a mirror of this paternalism seen in tech moguls' self-serving yet outwardly ever-so-altruistic framing of Facebook (a widely used medium for interpersonal communication, however 'flawed')... Which leads to the question, what baseline is implied by 'addiction-attention economy'  models?
+
+Johann Hari and Gabor Maté are perhaps the foremost self-styled 'experts' on addiction, the former now apparently arguing against biological explanations of depression (with no formal training in addiction research, but rather seeking a new career following his firing for plagiarism while writing godawful columns at the Indy).
+
+P.S.: [this article][Peele11] gives a very tactful criticism of Gabor Maté's framing of addiction. While providing him due respect for his work with addicts, it notes how the reductionism of his views [namely, addiction being wholly a response to childhood trauma] limit the approach to, and understanding of, the psychological aspect of the condition (Hari on the other hand strikes me as nothing but a pure grifter)
+
+[Peele11]: https://www.psychologytoday.com/blog/addiction-in-society/201112/the-seductive-dangerous-allure-gabor-mat "Stanton Peele (5 December 2011) The Seductive (But Dangerous) Allure of Gabor Maté. Psychology Today"

@@ -1,1 +1,1 @@
--
+Of all the main organisational tasks, the remaining one I see as most prominent is the management of scientific ideas—be this as simple as topic/clustering or bottom-up [entity recognition-based] textual methods; either way I am still yet to even attempt a real mode of structural organisation, and so the concept of literature review/curation still feels decidedly manual/old-fashioned.

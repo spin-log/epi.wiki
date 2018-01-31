@@ -1,1 +1,1 @@
--
+Automation can be a thought experiment, where the eventual best solution is actually a matter of habituation/self-discipline (i.e., to consider or even plan/make arrangements for automation may allow for a conceptual exploration before resolving to take on manual commitments).
