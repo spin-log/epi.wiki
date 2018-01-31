@@ -1,1 +1,5 @@
--
+Max Kreminski's [_Epitaph_][epitaph] game on guided civilisational development includes 'tech trees' (i.e. development contingent on prior developments), which made me consider two things: 1) how having specific interests gives a sense of valency? momentum? coherence? in society, cf. earlier open-ended/nondefinite/unforeclosed sense of self and 2) how we feel that this is possibly how everyone else must see the world (when in fact the perspective is often very specific/refined towards being such).
+
+[epitaph]: https://mkremins.github.io/epitaph/ "Max Kreminski (2016) Epitaph: idle game about existential risks and the death of civilizations"
+
+These personal trajectories are countable and enumerable. _Epitaph_ seems to invite the question of the value of such trajectories (existentially? morally/culturally/technically?). Being made to choose between such primitives in a literal 'many worlds' scenario is reminiscnet of 'simulationism' thought experiments (which, in the hands of Bostrom et al. are fashioned into... _[ends]_

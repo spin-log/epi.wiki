@@ -1,1 +1,9 @@
--
+In [_'Epigrams on Programming'_][Perlis82] (1982), Perlis observes in the penultimate epigram that: _“Epigrams have extremely low entropy.”_ This resonates with my practice of taking ‘an idea log’ (no pun intended) herein, which this observation leads me to believe may have something to do with this constructed state of 'extremely low entropy'.
+
+[Perlis82]: http://pu.inf.uni-tuebingen.de/users/klaeren/epigrams.html "Alan J. Perlis (1982) Epigrams on Programming. SIGPLAN Notices 17(9), 7-13"
+
+Nested between 121 and 122 in the closing section is an unnumbered assertion that 'meta-epigrams' are presupposed by epigrams' existence, which it is to be presumed the final 9 entries must be (being self-referential, i.e. epigrams about epigrams). The general sentiment across the meta-epigrams bolsters that of the penultimate, of the epigram as 'interface', 'crystallising', 'parameteris[ing]', 'scorning detail'.
+
+Given the definition of epigram as concise, with wit/sarcasm, this 'idea log' perhaps is more of an 'epigrammatic discourse' (i.e. one dealing pointedly with a single thought and often containing an ingenious turn of thought—as per Merriam Webster).
+
+Regardless, I see the entropy status as the key shared function here—in forcing onself to hone a single thought, or react to a single event, the writer is made to write with purpose, and any lack therein ('filler') is brought to the fore on rereading. Without such restraint imposed, it would seem trivial to weave arbitrarily high entropy into such a process of ideation—as Knuth writes of the _I Ching_ in his foreword to _'Combinatorics: Ancient & Modern'_ (Wilson and Watkins, 2013), p. 5, “[such] technique yields [2ⁿ×2ⁿ, n=6] 4096 ways to ponder existential mysteries, as well as a Markov process by which change itself might perhaps give meaning to life.”

@@ -1,1 +1,1 @@
--
+It's a powerful alert when you can't immediately account for how a period of time in your day was spent. It suggests good compartmentalisation, insofar as your activity did not leave a trace to recall from, but also obviously suggests more care be paid to the allocation/logging of activities. 'Declaring bankruptcy' and leaving an unknown in your schedule is acceptable if it serves as catalyst to become more active/conscientious in this regard going forward.

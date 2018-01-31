@@ -1,1 +1,1 @@
--
+Traditional desktop processing applications maintain one monolithic document, into which storage and display are one and the same. There is little support for focusing on the needs and development of one passage of text at a time.

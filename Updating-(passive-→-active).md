@@ -1,1 +1,5 @@
--
+Traditional approach of newsletters, Twitter and Slack bots, alert systems is that you, the user, ought to be updated, cf. some table _upon which you process_. This makes the difference between active and passive updating. Take for e.g. the [IDP papers bot][IDPbot], the breakdown of which catalysed me to consider (but still not implement!) a more robust database _which would then be the source of the feed_. Probably a lot could be said on how active/passive reinforce one another favourably, but I find passive easier ∴ more common.
+
+[IDPbot]: https://twitter.com/idp_papers "Twitter @IDP_papers: Intrinsically Disordered Proteins scholarly alerts bot (2014-2016)"
+
+As well as considering this as active/passive, can also think of such processes as constructive vs. 'lossy'/destructive (not that what is abstracted away in communication is destroyed, but that it is not [necessarily!] consolidated, thus 'lost')—consider how tweets vs. a Wiki repository act to dissipate vs. structure/consolidate.

@@ -1,1 +1,1 @@
--
+The problem with task switching can be the barrier to saved state—whereby leaving things open enforces difficulty in switching, never truly getting a clean workspace leads to never trying to establish practices of 'cleaning' a workspace down ⇒ general 'poor task hygiene' in a guise of multitasking.
