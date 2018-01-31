@@ -1,1 +1,10 @@
--
+Having felt for a long time that the arrival of new web resources [as a user] was overwhelming, to the point that I was 'drowning' in miscellaneous items, often seeing them slip by and having no mechanism to fasten them into permanence, I now see things rather differently. My reflex is to identify the important things (e.g. [a blog post on mental models][] written by a software engineer) and even if not attending to its contents immediately, to note it down in a [`qu-reeds`][qu⠶reed] repo [wiki], which enables me to then go on to read something of less importance (e.g. a blog post serving as a _news_ item on cryptographic security flaws) which I don't wish to save for posterity (but may still want to read).
+
+[Akhmechet16]: http://www.defmacro.org/2016/12/22/models.html "Slava Akhmechet (2016) Mental models"
+[qu⠶reed]: https://github.com/qu-reeds/ "queck ⠶ reeds"
+
+The resultant sensation is that, far from drowning, I am deliberately permitting transience in specific resources, and avoiding it elsewhere. The extent to which this is a 'leaky' abstraction is made evident by enforcing 'tab zero'—allowing computer browsers to be shut down/computer powered off and done periodically on mobile. If its opposite was 'drowning', then perhaps we would call this 'swimming'.
+
+I'm drawn to the idea of helpful abstractions (e.g. categorised lists) as 'rafts', or perhaps the reflex to use such tools as being the 'strokes' of a swimmer. Potential pitfalls of such language may include a disregard for long-term improvements/enhancements. Rafts may 'spring a leak' (e.g. if it's ambiguous which category something should go in) perhaps, or something may 'attach' to one's person (e.g. the tab you don't want to close on your phone but are thinking about or discussing, e.g. a competition you want to enter).
+
+Nevertheless, I like it, and kind of see in it the implication of a tradeoff between focus on 'the stream' and attending to that which has already arrived. Unlike a river, the flow can be averted just be stopping its processing.
