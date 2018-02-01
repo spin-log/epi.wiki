@@ -106,7 +106,7 @@
 
 ## 22
 
-- ⠶ 0: (See note)
+- ⠶ 0: [[Rejoinder to 'tech addiction' rhetoric]]
 - ⠶ 1: [[Explorations on maps]]
 
 ## 23
