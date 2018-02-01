@@ -1,1 +1,3 @@
--
+French has a lovely turn of phrase for 'a witticism', a literary term that is commonly expressed as « _mot d'esprit_ » ("word of intelligence/intellect/mind" etc.), « _saillie_ », from « _saillir_ », to jut out (« _faire saillir_ » is to flex – _gonfler_), its archaic Old French meaning was to 'spurt', and thus to sire (to procreate).
+
+A 'sally' in English is a sudden rushing forth, a witty statement or quip, which to me suggests the image of it being a 'surpassing of surface [appearances]' (as in the French's sense of jutting out). This feels just as poetic as the often acknowledged French idiom « _l'esprit d'escalier_ » ('the wit of the staircase' – i.e. to think of a witty response too late)
