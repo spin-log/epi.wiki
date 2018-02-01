@@ -9,6 +9,7 @@ I've written ([[⑱⠶Jan23⠶1|The possibility of step change]]) of this instru
 It is the expectation mixed into the objective ('self-awareness' of ends) which prevents such relation to the process of writing from escaping the present, from 'speaking around the present', not because it lacks a present, or is not acknowledging it, but because it only seeks to sow in the present, and expects no return or realisation until the future – and most importantly, this future realisation _will have_ already settled, already been whisked off into everything it came into contact with and cross-pollinated on the approach. This change will, I predict, come about as the primary networks transition from the likes\* of a social graph (populated by the discretised reductions of human life that were forced upon Web 2.0's meatspace adopters) to the 'self-aware' networks of machine intelligence\*\*, in which the primary subject is no longer [only] the social body [i.e. users subjected to RecSys etc.] but also cyborg indeterminacies as both platform and user gain A.I. tooling that lays out activation maps at every level (?)
 
 \* no pun intended ! {honestly!}
+
 \*\* I had a clear idea for a moment here but it evaporated as I tried to write it out
 
 \[N.B.: this section was referring to Antonia Majaca and Luciano Parisi's Nov ⑯ e-flux essay: 
