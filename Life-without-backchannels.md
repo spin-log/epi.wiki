@@ -1,1 +1,1 @@
-One corollary of '[[External everything|external everything]]' is the state of life 
+One corollary of '[[external everything|External everything]]' is the state of life 
