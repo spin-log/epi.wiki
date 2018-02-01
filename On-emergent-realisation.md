@@ -1,1 +1,1 @@
--
+When using an online forum for Q&A, it's often found [among beginners especially] that the act of formulating the question ends up resolving it. The enforced format of a detailed description, explanation of a first attempt, and rewording it so as to be as concise and precise as possible often is catalyst enough to resolve the issue without any responder. A parallel exists between this 'emergent' realisation and... _[ends]_

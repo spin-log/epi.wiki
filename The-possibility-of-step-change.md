@@ -1,1 +1,1 @@
--
+(Forgot to write down) ... that one must be aware of the possibility of step change improvements, not subscribe to notions of 'tradeoff' that 'miserabilise' chance at the rate/scale of work seen amongst the top class of researchers, etc.
