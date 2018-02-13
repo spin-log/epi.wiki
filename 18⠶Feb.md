@@ -57,11 +57,11 @@
 ## 12
 
 - ⠶ 0: [[Self-lubricating slippery slopes]]
-- ⠶ 1: [[]]
+- ⠶ 1: [[Against incremental recusal]]
 
 ## 13
 
-- ⠶ 0: [[]]
+- ⠶ 0: [[Perturbation tactic]]
 - ⠶ 1: [[]]
 
 ## 14
